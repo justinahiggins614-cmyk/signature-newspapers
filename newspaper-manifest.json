@@ -2,24 +2,24 @@
  "site_id": "SIGNATURE-GLOBAL-NEWSPAPER-ARCHIVE",
  "site_name": "The Signature Global Newspaper Archive",
  "site_version": "1.0",
- "archive_version": "2026-11-30",
- "total_editions": 360,
- "total_articles": 2160,
+ "archive_version": "2026-12-01",
+ "total_editions": 366,
+ "total_articles": 2196,
  "total_papers": 6,
  "total_regions": 6,
  "total_entities": 0,
  "earliest_date": "2026-09-28",
- "latest_date": "2026-11-30",
+ "latest_date": "2026-12-01",
  "goal": "1,000,000 editions + articles",
  "schema_version": "JAH-NEWSPAPER-RECORD/1.0",
  "index_version": "1.0",
- "index_hash": "e4f9ecd29ccb40a77b9b628c8c8f3aa68a11729a7259d2dffb11bedaf19dfc81",
+ "index_hash": "090f73baf65e1973d49241014fd7146e06f96e44b45f2de5685257d50d2bb3cf",
  "generator_version": "code/gen_editions.py (SALT 20261002)",
  "fictionality_status": "ECOSYSTEM_REPORTED",
  "fictionality_note": "The archive holds only real Signature-ecosystem news: every edition reports real events from the Signature website network, verified from the sites' own data. The retired fiction archive (2,160 editions) was removed outright on 2026-10-08 per the publisher's order. No real-world news, no real persons named.",
  "license": "Original Signature-generated content. Read, copy and download freely from this archive.",
  "created": "2025-10-03",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "canonical_url": "https://justinahiggins614-cmyk.github.io/signature-newspapers/",
  "records": {
   "edition_id": "JAH-ED-######",
@@ -46,54 +46,54 @@
    "name": "The Signature Daily Globe",
    "region_id": "JAH-REGION-000001",
    "region": "the Signature ecosystem",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002161",
-   "latest_edition": "JAH-ED-002515"
+   "latest_edition": "JAH-ED-002521"
   },
   {
    "paper_id": "JAH-PAPER-000002",
    "name": "The Meridian Herald",
    "region_id": "JAH-REGION-000002",
    "region": "Catalogs & Records",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002162",
-   "latest_edition": "JAH-ED-002516"
+   "latest_edition": "JAH-ED-002522"
   },
   {
    "paper_id": "JAH-PAPER-000003",
    "name": "The Argent Post",
    "region_id": "JAH-REGION-000003",
    "region": "AI & Systems",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002163",
-   "latest_edition": "JAH-ED-002517"
+   "latest_edition": "JAH-ED-002523"
   },
   {
    "paper_id": "JAH-PAPER-000004",
    "name": "The Northlight Times",
    "region_id": "JAH-REGION-000004",
    "region": "Builders & Labs",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002164",
-   "latest_edition": "JAH-ED-002518"
+   "latest_edition": "JAH-ED-002524"
   },
   {
    "paper_id": "JAH-PAPER-000005",
    "name": "The Sunspire Gazette",
    "region_id": "JAH-REGION-000005",
    "region": "Library & Culture",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002165",
-   "latest_edition": "JAH-ED-002519"
+   "latest_edition": "JAH-ED-002525"
   },
   {
    "paper_id": "JAH-PAPER-000006",
    "name": "The Tidewater Chronicle",
    "region_id": "JAH-REGION-000006",
    "region": "Markets",
-   "edition_count": 60,
+   "edition_count": 61,
    "first_edition": "JAH-ED-002166",
-   "latest_edition": "JAH-ED-002520"
+   "latest_edition": "JAH-ED-002526"
   }
  ]
 }
