@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "algorithm": "SHA-256",
  "files": {
-  "api.json": "0f62be701a5b09768fc847af6a2b29c2af08d968f69d640ce832de91710b03ed",
-  "articles.idx.json": "9b1ee400718f0a29c08116356a879f69a30705bfb7f5bc6ead64f62f63c84428",
-  "articles.idx.json.gz": "c9e8639419b7cf12901a6ec1876abfc6a279ce6645a0a51557dcc191770abd46",
-  "articles.search.json": "0fa4588a5547ed660a750179ed01cb77d435ad0d927fe25a986bb4ac4261829c",
-  "articles.search.json.gz": "3ce456d3a576a24ccba6835b98c70dec2708aff755ba4218ac649fb9ec0e4d76",
-  "editions.idx.json": "66d9cc3ec8c8bed82e2bd766dd562c9a531d29de0a67bea075f578eab55ce364",
-  "editions.idx.json.gz": "c13d0ba0dbdd9d746360150294aa90737ca75fe8d5c3041c345206abf08576f3",
+  "api.json": "30c84480ad2b77503f7b6d433425fadd4ca59abbfbeec596b55f40351981a7d9",
+  "articles.idx.json": "c244d45dea60587a8c336c2cc266ac352972d3344b9db4e3b60fe04706210658",
+  "articles.idx.json.gz": "e579456cf2c5c017344082a248f68ce0b6be6fd5195d4751a211a1674f37d76a",
+  "articles.search.json": "f68d9a72ef2cc853a03cc0b2aae00178dd287e3c4265b7975ed0db86bb6c303b",
+  "articles.search.json.gz": "8e0bd884e1d3697db77bc1c2c54fc68da229d10e007637034e88af7443a65f23",
+  "editions.idx.json": "9bd2e5c2818a078215a7ca82dace0b63a2b93cb5f3906c8634914dc6c7da957f",
+  "editions.idx.json.gz": "8e1c3233e33f95c397da205e3656bd43b46c5574e9573bc7780fb4c188dc2f99",
   "entities.idx.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "entities.idx.json.gz": "a9b949b85bec4bb256253cfef7e8d402066f4aab4d3ec989e7428b25839e475a",
-  "hash-manifest.json": "8fb2d70a92812364fbbe2d9deb0aa2502c26fb437ca3cde67449d8e6ebb47ded",
-  "newspapers-catalog.json": "37de34089daea63fe42d56573830aa4a3e26b87e94bdf0468e3f54c31dcec058",
-  "papers.json": "fb9492f5d9a23c0dd54a95f2e786e3ab11a2b1cf59eeeae4f7de6e6d4d01f7e6",
+  "entities.idx.json.gz": "483e3edb27e1d33815c22722ae9d72c3013b91e036511e30249b76dc1f9b9ad2",
+  "hash-manifest.json": "996b202ad730399e371d5abec5ab4e1af6086348724ece921297cb832a7d2a5e",
+  "newspapers-catalog.json": "ee2f877ce6573c5109e3b3822c1cfd76865e8912e05d364f431aabb37f994660",
+  "papers.json": "5d741a14858e2741d2f96e39e2bad92d9f04d29e77988f4354e948cf308ae6b5",
   "regions.json": "1e017a99fd931181e7600906abcc19a9ae43fba6df313be1aa394c243d5c1852"
  }
 }
